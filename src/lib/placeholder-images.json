@@ -1,3 +1,112 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Moroccan national team celebrating with fans in a stadium",
+      "imageUrl": "https://images.unsplash.com/photo-1563299796-b729d0af54a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzb2NjZXIlMjBmYW5zfGVufDB8fHx8MTc2MzE1NTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soccer fans"
+    },
+    {
+      "id": "stadium-agadir",
+      "description": "Adrar Stadium in Agadir, an architectural marvel for AFCON.",
+      "imageUrl": "https://images.unsplash.com/photo-1685405662919-70d7329f76ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGFkaXVtJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2MzE1NTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stadium architecture"
+    },
+    {
+      "id": "stadium-casablanca",
+      "description": "Mohammed V Stadium in Casablanca, a historic football venue.",
+      "imageUrl": "https://images.unsplash.com/photo-1556764420-e37ef4cdfa5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGFkaXVtJTIwbGlnaHRzfGVufDB8fHx8MTc2MzE0MTUyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stadium lights"
+    },
+    {
+      "id": "stadium-rabat",
+      "description": "Prince Moulay Abdellah Stadium in Rabat, ready for exciting matches.",
+      "imageUrl": "https://images.unsplash.com/photo-1761680576106-65bcc35c78e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFkaXVtJTIwZmllbGR8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stadium field"
+    },
+    {
+      "id": "stadium-marrakech",
+      "description": "Marrakech Stadium, blending modern design with traditional aesthetics.",
+      "imageUrl": "https://images.unsplash.com/photo-1760449887439-b148fb6567ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjBzdGFkaXVtfGVufDB8fHx8MTc2MzEwMzE5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern stadium"
+    },
+    {
+      "id": "city-marrakech",
+      "description": "Jemaa el-Fnaa square in Marrakech at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1693173271776-0277b5bbceac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMHNxdWFyZXxlbnwwfHx8fDE3NjMxMTY3MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city square"
+    },
+    {
+      "id": "city-casablanca",
+      "description": "Hassan II Mosque in Casablanca, an iconic landmark.",
+      "imageUrl": "https://images.unsplash.com/photo-1619259894990-79119c815caf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3NxdWUlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzYzMTI3MzQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque architecture"
+    },
+    {
+      "id": "city-rabat",
+      "description": "The picturesque blue and white streets of the Kasbah of the Udayas in Rabat.",
+      "imageUrl": "https://images.unsplash.com/photo-1506625361699-f5757171b16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVlJTIwY2l0eXxlbnwwfHx8fDE3NjMwNTU4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue city"
+    },
+    {
+      "id": "city-agadir",
+      "description": "The beautiful coastline and beach of Agadir.",
+      "imageUrl": "https://images.unsplash.com/photo-1561571994-3c61c554181a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3NjMwNzk0MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "hotel-1",
+      "description": "A luxurious hotel room with a view.",
+      "imageUrl": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBob3RlbHxlbnwwfHx8fDE3NjMxMDQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury hotel"
+    },
+    {
+      "id": "hotel-2",
+      "description": "A cozy and affordable hotel room.",
+      "imageUrl": "https://images.unsplash.com/photo-1640276751820-7a295bee77aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb3p5JTIwcm9vbXxlbnwwfHx8fDE3NjMxNTEwNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy room"
+    },
+    {
+      "id": "hotel-3",
+      "description": "A mid-range hotel with modern amenities.",
+      "imageUrl": "https://images.unsplash.com/photo-1678698437400-ce344b987821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3RlbHxlbnwwfHx8fDE3NjMwOTc4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern hotel"
+    },
+    {
+      "id": "food-tagine",
+      "description": "A delicious Moroccan tagine, slow-cooked to perfection.",
+      "imageUrl": "https://images.unsplash.com/photo-1682370207954-c8a9cccaabb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3JvY2NhbiUyMGZvb2R8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan food"
+    },
+    {
+      "id": "food-couscous",
+      "description": "A traditional plate of Moroccan couscous with vegetables and meat.",
+      "imageUrl": "https://images.unsplash.com/photo-1613653739328-e86ebd77c9c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cmFkaXRpb25hbCUyMGZvb2R8ZW58MHx8fHwxNzYzMTE2MzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traditional food"
+    },
+    {
+      "id": "food-rfissa",
+      "description": "A savory Moroccan dish called Rfissa.",
+      "imageUrl": "https://images.unsplash.com/photo-1590944391918-8737b559b7ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzcGVjaWFsdHklMjBkaXNofGVufDB8fHx8MTc2MzE1NTYxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "specialty dish"
+    },
+    {
+      "id": "activity-sahara",
+      "description": "A camel caravan trekking through the Sahara desert at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1574545190184-d67b04202272?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZXNlcnQlMjBjYW1lbHxlbnwwfHx8fDE3NjMwMzQ1MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert camel"
+    },
+    {
+      "id": "activity-medina",
+      "description": "Exploring the narrow, bustling alleys of a Moroccan medina.",
+      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXQlMjBzdHJlZXR8ZW58MHx8fHwxNzYzMTI3NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "market street"
+    },
+    {
+      "id": "activity-surfing",
+      "description": "A surfer riding a wave on the Moroccan coast.",
+      "imageUrl": "https://images.unsplash.com/photo-1723301205328-1079fe589f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvY2VhbiUyMHN1cmZpbmd8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ocean surfing"
+    }
+  ]
 }

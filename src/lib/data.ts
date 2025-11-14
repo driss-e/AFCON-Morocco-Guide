@@ -1,0 +1,124 @@
+import type { Stadium, City, Hotel, Restaurant, Article, Activity } from './types';
+
+export const stadiums: Stadium[] = [
+  {
+    id: 'agadir',
+    name: 'Adrar Stadium',
+    city: 'Agadir',
+    capacity: 45480,
+    description: 'A modern multi-purpose stadium in Agadir, primarily used for football matches. It is home to Hassania Agadir.',
+    gates: 'Main Gates A, B, C, D',
+    transport: 'Bus lines 10, 11. Special shuttles on match days.',
+    mapLocation: { lat: 30.38, lng: -9.51 },
+    imageId: 'stadium-agadir',
+  },
+  {
+    id: 'casablanca',
+    name: 'Mohammed V Stadium',
+    city: 'Casablanca',
+    capacity: 45891,
+    description: 'Part of a large athletic complex, this stadium is the home of Raja CA and Wydad AC.',
+    gates: 'East, West, North, South Stands',
+    transport: 'Tramway Line T2. Close to Casa-Voyageurs train station.',
+    mapLocation: { lat: 33.58, lng: -7.65 },
+    imageId: 'stadium-casablanca',
+  },
+  {
+    id: 'rabat',
+    name: 'Prince Moulay Abdellah Stadium',
+    city: 'Rabat',
+    capacity: 53000,
+    description: 'Home of the Moroccan national football team and FAR Rabat, this stadium has hosted many international events.',
+    gates: 'Gates 1 to 16',
+    transport: 'City bus lines 8, 12. Taxis readily available.',
+    mapLocation: { lat: 33.95, lng: -6.87 },
+    imageId: 'stadium-rabat',
+  },
+  {
+    id: 'marrakech',
+    name: 'Marrakech Stadium',
+    city: 'Marrakech',
+    capacity: 45240,
+    description: 'Known for its stunning architecture, this stadium is located on the outskirts of Marrakech.',
+    gates: 'Entrances 1, 2, 3, 4',
+    transport: 'Shuttle buses from city center. Taxis available.',
+    mapLocation: { lat: 31.69, lng: -8.03 },
+    imageId: 'stadium-marrakech',
+  },
+];
+
+export const cities: City[] = [
+  {
+    id: 'marrakech',
+    name: 'Marrakech',
+    description: 'The vibrant "Red City", famous for its souks, palaces, and the lively Jemaa el-Fnaa square.',
+    attractions: ['Jemaa el-Fnaa', 'Majorelle Garden', 'Bahia Palace', 'Koutoubia Mosque'],
+    food: ['Tanjia', 'Mechoui', 'Various tagines'],
+    culture: 'A hub of traditional Moroccan craftsmanship and storytelling.',
+    transport: 'Well-served by taxis, buses, and horse-drawn carriages (calèches).',
+    stadiumId: 'marrakech',
+    imageId: 'city-marrakech',
+  },
+  {
+    id: 'casablanca',
+    name: 'Casablanca',
+    description: 'Morocco\'s economic capital, a bustling metropolis with a blend of modern and traditional architecture.',
+    attractions: ['Hassan II Mosque', 'Old Medina', 'Corniche', 'Rick\'s Café'],
+    food: ['Fresh seafood', 'International cuisine'],
+    culture: 'A modern city with a rich colonial heritage and vibrant arts scene.',
+    transport: 'Features a modern tramway system, extensive bus network, and train connections.',
+    stadiumId: 'casablanca',
+    imageId: 'city-casablanca',
+  },
+  {
+    id: 'rabat',
+    name: 'Rabat',
+    description: 'The capital city of Morocco, known for its landmarks that speak to its Islamic and French-colonial heritage.',
+    attractions: ['Kasbah of the Udayas', 'Hassan Tower', 'Mausoleum of Mohammed V', 'Chellah Necropolis'],
+    food: ['Couscous', 'Fish Tagine'],
+    culture: 'A more relaxed atmosphere with historical sites and beautiful gardens.',
+    transport: 'Efficient tramway and bus systems. Easy to navigate.',
+    stadiumId: 'rabat',
+    imageId: 'city-rabat',
+  },
+   {
+    id: 'agadir',
+    name: 'Agadir',
+    description: 'A major modern city on the coast of the Atlantic Ocean, known for its beautiful beaches and seaside promenade.',
+    attractions: ['Agadir Beach', 'Souk El Had', 'Kasbah (Agadir Oufella)', 'Marina'],
+    food: ['Grilled sardines', 'Seafood pastilla'],
+    culture: 'A resort town with a focus on beach life and water sports.',
+    transport: 'Mainly served by buses and taxis.',
+    stadiumId: 'agadir',
+    imageId: 'city-agadir',
+  },
+];
+
+export const hotels: Hotel[] = [
+  { id: 'h1', name: 'Royal Mansour', price: 'luxury', rating: 5, distanceToStadium: 5.2, cityId: 'marrakech', imageId: 'hotel-1' },
+  { id: 'h2', name: 'Ibis Budget', price: 'budget', rating: 3, distanceToStadium: 2.1, cityId: 'casablanca', imageId: 'hotel-2' },
+  { id: 'h3', name: 'Sofitel Jardin des Roses', price: 'luxury', rating: 5, distanceToStadium: 3.5, cityId: 'rabat', imageId: 'hotel-1' },
+  { id: 'h4', name: 'Hotel Riu Palace Tikida', price: 'mid-range', rating: 4, distanceToStadium: 4.0, cityId: 'agadir', imageId: 'hotel-3' },
+  { id: 'h5', name: 'Kenzi Tower Hotel', price: 'mid-range', rating: 4, distanceToStadium: 1.5, cityId: 'casablanca', imageId: 'hotel-3'},
+];
+
+export const restaurants: Restaurant[] = [
+  { id: 'r1', name: 'Nomad', cuisine: 'Modern Moroccan', priceRange: 'mid-range', location: 'Marrakech Medina', stadiumProximity: 6, imageId: 'food-tagine' },
+  { id: 'r2', name: 'La Sqala', cuisine: 'Traditional Moroccan', priceRange: 'mid-range', location: 'Casablanca', stadiumProximity: 3, imageId: 'food-couscous' },
+  { id: 'r3', name: 'Dinarjat', cuisine: 'Fine Dining Moroccan', priceRange: 'luxury', location: 'Rabat Medina', stadiumProximity: 5, imageId: 'food-rfissa' },
+];
+
+export const articles: Article[] = [
+  { slug: 'afcon-match-schedule', title: 'Complete AFCON 2025 Match Schedule', author: 'AFCON Guide Staff', date: '2024-10-15', category: 'Match schedules', imageId: 'stadium-rabat', content: 'Detailed content about the match schedule...' },
+  { slug: 'fan-tips-for-stadiums', title: 'Top 10 Tips for Fans at the Stadium', author: 'Said Alaoui', date: '2024-10-18', category: 'Fan tips', imageId: 'hero-image', content: 'Detailed content with tips for fans...' },
+  { slug: 'understanding-moroccan-culture', title: 'A Guide to Moroccan Culture & Etiquette', author: 'Fatima Zahra', date: '2024-10-20', category: 'Moroccan culture', imageId: 'city-marrakech', content: 'Detailed content about Moroccan culture...' },
+];
+
+export const activities: Activity[] = [
+    { id: 'a1', title: 'Sahara Desert Trips', description: 'Experience the magic of the Sahara with a 3-day trip from Marrakech.', category: 'Day trips', imageId: 'activity-sahara'},
+    { id: 'a2', title: 'Medina Guided Tours', description: 'Get lost in the history and culture of Morocco\'s ancient cities.', category: 'Experiences', imageId: 'activity-medina'},
+    { id: 'a3', title: 'Quad Biking in the Palm Grove', description: 'An adrenaline-filled adventure in the palm groves of Marrakech.', category: 'Adventure', imageId: 'stadium-marrakech'},
+    { id: 'a4', title: 'Surfing in Taghazout', description: 'Ride the waves of the Atlantic in one of the world\'s best surfing spots.', category: 'Adventure', imageId: 'activity-surfing'},
+    { id: 'a5', title: 'Traditional Hammam & Spa', description: 'Relax and rejuvenate with a traditional Moroccan spa experience.', category: 'Relaxation', imageId: 'hotel-1'},
+    { id: 'a6', title: 'Shopping in the Souks', description: 'Find unique crafts, spices, and souvenirs in the bustling markets.', category: 'Shopping', imageId: 'city-marrakech'},
+];
