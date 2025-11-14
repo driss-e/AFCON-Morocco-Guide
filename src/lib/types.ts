@@ -35,6 +35,7 @@ export interface City {
 export interface Hotel {
   id: string;
   name: string;
+  description: string;
   price: 'budget' | 'mid-range' | 'luxury';
   rating: number;
   distanceToStadium: number;

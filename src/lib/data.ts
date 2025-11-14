@@ -95,11 +95,11 @@ export const cities: City[] = [
 ];
 
 export const hotels: Hotel[] = [
-  { id: 'h1', name: 'Royal Mansour', price: 'luxury', rating: 5, distanceToStadium: 5.2, cityId: 'marrakech', imageId: 'hotel-1' },
-  { id: 'h2', name: 'Ibis Budget', price: 'budget', rating: 3, distanceToStadium: 2.1, cityId: 'casablanca', imageId: 'hotel-2' },
-  { id: 'h3', name: 'Sofitel Jardin des Roses', price: 'luxury', rating: 5, distanceToStadium: 3.5, cityId: 'rabat', imageId: 'hotel-1' },
-  { id: 'h4', name: 'Hotel Riu Palace Tikida', price: 'mid-range', rating: 4, distanceToStadium: 4.0, cityId: 'agadir', imageId: 'hotel-3' },
-  { id: 'h5', name: 'Kenzi Tower Hotel', price: 'mid-range', rating: 4, distanceToStadium: 1.5, cityId: 'casablanca', imageId: 'hotel-3'},
+  { id: 'h1', name: 'Royal Mansour', description: 'An opulent oasis offering private riads, three Michelin-starred restaurants, and a world-class spa, representing the pinnacle of Moroccan luxury.', price: 'luxury', rating: 5, distanceToStadium: 5.2, cityId: 'marrakech', imageId: 'hotel-1' },
+  { id: 'h2', name: 'Ibis Budget', description: 'A clean, modern, and affordable option for travelers, providing essential comfort and convenience near the city center.', price: 'budget', rating: 3, distanceToStadium: 2.1, cityId: 'casablanca', imageId: 'hotel-2' },
+  { id: 'h3', name: 'Sofitel Jardin des Roses', description: 'A luxurious hotel set in a vast garden, featuring elegant rooms, a magnificent spa, and several gourmet restaurants.', price: 'luxury', rating: 5, distanceToStadium: 3.5, cityId: 'rabat', imageId: 'hotel-1' },
+  { id: 'h4', name: 'Hotel Riu Palace Tikida', description: 'An all-inclusive beachfront resort with multiple pools, themed restaurants, and direct access to Agadir\'s sandy shores.', price: 'mid-range', rating: 4, distanceToStadium: 4.0, cityId: 'agadir', imageId: 'hotel-3' },
+  { id: 'h5', name: 'Kenzi Tower Hotel', description: 'Located in one of Casablanca\'s twin towers, this hotel offers panoramic city views, a premium spa, and sophisticated dining options.', price: 'mid-range', rating: 4, distanceToStadium: 1.5, cityId: 'casablanca', imageId: 'hotel-3'},
 ];
 
 export const restaurants: Restaurant[] = [

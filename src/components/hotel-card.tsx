@@ -1,14 +1,17 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { Star, MapPin, DollarSign } from 'lucide-react';
 import type { Hotel } from '@/lib/types';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import {
   Card,
   CardContent,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
 import { Badge } from './ui/badge';
+import { Button } from './ui/button';
 import { cities } from '@/lib/data';
 
 interface HotelCardProps {
@@ -35,7 +38,7 @@ export function HotelCard({ hotel }: HotelCardProps) {
   const city = cities.find(c => c.id === hotel.cityId);
 
   return (
-    <Card className="overflow-hidden transition-all hover:shadow-lg">
+    <Card className="flex flex-col overflow-hidden transition-all hover:shadow-lg">
       {placeholder && (
         <div className="relative h-48 w-full">
           <Image
@@ -58,7 +61,7 @@ export function HotelCard({ hotel }: HotelCardProps) {
             )}
         </div>
       </CardHeader>
-      <CardContent className="space-y-4">
+      <CardContent className="flex-grow space-y-4">
         <div className="flex items-center justify-between">
             <div className="flex items-center gap-1">{renderStars(hotel.rating)}</div>
             <Badge variant="secondary" className="capitalize">{hotel.price}</Badge>
@@ -69,6 +72,11 @@ export function HotelCard({ hotel }: HotelCardProps) {
           <span>{hotel.distanceToStadium}km to stadium</span>
         </div>
       </CardContent>
+      <CardFooter>
+        <Button asChild className="w-full">
+          <Link href={`/hotels/${hotel.id}`}>View Details</Link>
+        </Button>
+      </CardFooter>
     </Card>
   );
 }
