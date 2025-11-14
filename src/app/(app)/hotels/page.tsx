@@ -1,4 +1,5 @@
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { HotelCard } from '@/components/hotel-card';
+import { hotels } from '@/lib/data';
 
 export default function HotelsPage() {
   return (
@@ -6,16 +7,11 @@ export default function HotelsPage() {
       <h1 className="text-4xl font-bold tracking-tight font-headline mb-8">
         Find Your Stay
       </h1>
-      <Card>
-        <CardHeader>
-          <CardTitle>Coming Soon</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <p>
-            Our hotel listings with advanced filtering options are currently under construction. Please check back soon!
-          </p>
-        </CardContent>
-      </Card>
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        {hotels.map((hotel) => (
+          <HotelCard key={hotel.id} hotel={hotel} />
+        ))}
+      </div>
     </div>
   );
 }
