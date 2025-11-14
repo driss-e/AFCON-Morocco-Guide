@@ -167,4 +167,7 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c2', title: 'Mint Tea Ceremony', description: 'Learn about the rituals and importance of hospitality associated with Moroccan mint tea.', category: 'Tradition', imageId: 'culture-tea' },
   { id: 'c3', title: 'Gnawa Music', description: 'Explore the mystical sounds and spiritual roots of Gnawa music, a cornerstone of Moroccan heritage.', category: 'Music', imageId: 'culture-music' },
   { id: 'c4', title: 'Greetings and Etiquette', description: 'A guide to polite greetings and social etiquette to navigate interactions with respect.', category: 'Etiquette', imageId: 'activity-medina' },
+  { id: 'c5', title: 'The Flavor of Tagine', description: 'Delve into the world of Tagine, the iconic slow-cooked stew that is a staple of Moroccan cuisine.', category: 'Tradition', imageId: 'food-tagine' },
+  { id: 'c6', title: 'Souks & Bargaining', description: 'Experience the vibrant marketplace culture and learn the friendly art of bargaining.', category: 'Tradition', imageId: 'activity-medina' },
+  { id: 'c7', title: 'Zellige Tilework', description: 'Admire the intricate and colorful geometric tilework that adorns many Moroccan buildings.', category: 'Art', imageId: 'city-casablanca' },
 ];
