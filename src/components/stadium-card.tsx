@@ -44,7 +44,7 @@ export function StadiumCard({ stadium }: StadiumCardProps) {
           <Users className="h-4 w-4" />
           <span>{stadium.capacity.toLocaleString()} Capacity</span>
         </div>
-        <p className="mt-4 text-sm leading-relaxed">{stadium.description}</p>
+        <p className="mt-4 text-sm leading-relaxed line-clamp-2">{stadium.description}</p>
         <Button asChild className="mt-4 w-full">
           <Link href={`/stadiums/${stadium.id}`}>View Details</Link>
         </Button>
