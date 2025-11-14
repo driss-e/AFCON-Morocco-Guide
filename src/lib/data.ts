@@ -173,4 +173,9 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c8', title: 'Hammam Experience', description: 'Understand the cultural significance of the public bathhouse, a place for cleansing and socializing.', category: 'Tradition', imageId: 'culture-hammam' },
   { id: 'c9', title: 'The Fantasia', description: 'Witness the exhilarating traditional equestrian performance that simulates a military charge.', category: 'Art', imageId: 'culture-fantasia' },
   { id: 'c10', title: 'Leather Tanneries', description: 'Discover the ancient and pungent process of tanning leather in cities like Fes.', category: 'Tradition', imageId: 'culture-tannery' },
+  { id: 'c11', title: 'The Moroccan Caftan', description: 'Explore the elegance and history of the Caftan, a traditional Moroccan garment worn for special occasions.', category: 'Tradition', imageId: 'culture-caftan' },
+  { id: 'c12', title: 'Amazigh (Berber) Heritage', description: 'Learn about the indigenous Amazigh people, their language, and their rich cultural contributions to Morocco.', category: 'Tradition', imageId: 'culture-amazigh' },
+  { id: 'c13', title: 'Henna Art', description: 'Discover the tradition of Henna, a form of temporary body art used for celebrations and blessings.', category: 'Art', imageId: 'culture-henna' },
+  { id: 'c14', title: 'Storytelling in Jemaa el-Fnaa', description: 'Experience the ancient art of storytelling (Hikayat) that comes alive in Marrakech\'s main square.', category: 'Art', imageId: 'city-marrakech' },
+  { id: 'c15', title: 'Argan Oil Production', description: 'Learn how the famous Argan oil is traditionally produced by local cooperatives, a process unique to Morocco.', category: 'Tradition', imageId: 'culture-argan' },
 ];
