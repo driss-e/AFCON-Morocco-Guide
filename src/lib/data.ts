@@ -178,4 +178,9 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c13', title: 'Henna Art', description: 'Discover the tradition of Henna, a form of temporary body art used for celebrations and blessings.', category: 'Art', imageId: 'culture-henna' },
   { id: 'c14', title: 'Storytelling in Jemaa el-Fnaa', description: 'Experience the ancient art of storytelling (Hikayat) that comes alive in Marrakech\'s main square.', category: 'Art', imageId: 'city-marrakech' },
   { id: 'c15', title: 'Argan Oil Production', description: 'Learn how the famous Argan oil is traditionally produced by local cooperatives, a process unique to Morocco.', category: 'Tradition', imageId: 'culture-argan' },
+  { id: 'c16', title: 'Moroccan Carpets', description: 'Unravel the stories woven into intricate Berber carpets, each with unique regional patterns and colors.', category: 'Art', imageId: 'culture-carpets' },
+  { id: 'c17', title: 'Ras el Hanout', description: 'Explore the "head of the shop" spice blend, a complex mix that can contain over 30 ingredients.', category: 'Tradition', imageId: 'culture-spices' },
+  { id: 'c18', title: 'Pottery and Ceramics', description: 'Discover the vibrant, hand-painted pottery from cities like Safi and Fes.', category: 'Art', imageId: 'culture-pottery' },
+  { id: 'c19', title: 'Moroccan Wedding', description: 'Learn about the elaborate, multi-day celebrations that are a cornerstone of family and community life.', category: 'Tradition', imageId: 'culture-wedding' },
+  { id: 'c20', title: 'The Doors of Morocco', description: 'Admire the ornate and symbolic doors that grace the entrances to riads, mosques, and homes.', category: 'Art', imageId: 'culture-doors' },
 ];

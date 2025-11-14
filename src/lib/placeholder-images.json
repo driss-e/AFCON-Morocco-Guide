@@ -167,6 +167,36 @@
       "description": "A woman demonstrating traditional Argan oil extraction.",
       "imageUrl": "https://images.unsplash.com/photo-1600428865979-b3c26265fa9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmdhbiUyMG9pbHxlbnwwfHx8fDE3NjMxMjAwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "argan oil"
+    },
+    {
+      "id": "culture-carpets",
+      "description": "Colorful, hand-woven Moroccan Berber carpets on display.",
+      "imageUrl": "https://images.unsplash.com/photo-1610423126131-28c11a684534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMGNhcnBldHxlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan carpet"
+    },
+    {
+      "id": "culture-spices",
+      "description": "A vibrant array of spices in a Moroccan souk, including Ras el Hanout.",
+      "imageUrl": "https://images.unsplash.com/photo-1594917543819-2173f0d4a7c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMHNwaWNlc3xlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan spices"
+    },
+    {
+      "id": "culture-pottery",
+      "description": "Hand-painted ceramic pottery and tagines for sale in a Moroccan market.",
+      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3JvY2NhbiUyMHBvdHRlcnl8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan pottery"
+    },
+    {
+      "id": "culture-wedding",
+      "description": "A Moroccan bride in traditional attire during a wedding celebration.",
+      "imageUrl": "https://images.unsplash.com/photo-1604274246733-14a0bf64a66a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3JvY2NhbiUyMHdlZGRpbmd8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan wedding"
+    },
+    {
+      "id": "culture-doors",
+      "description": "An ornate and beautifully detailed traditional Moroccan door.",
+      "imageUrl": "https://images.unsplash.com/photo-1590582763321-a4235e80b249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3JvY2NhbiUyMGRvb3J8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan door"
     }
   ]
 }
