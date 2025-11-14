@@ -1,4 +1,39 @@
-import type { Stadium, City, Hotel, Restaurant, Article, Activity } from './types';
+import type { Stadium, City, Hotel, Restaurant, Article, Activity, TransportOption } from './types';
+import { Train, Bus, TramFront, Car, Smartphone } from 'lucide-react';
+import React from 'react';
+
+export const transportOptions: TransportOption[] = [
+    {
+        id: 'train',
+        name: 'Trains (ONCF)',
+        description: 'Ideal for comfortable travel between major cities like Casablanca, Rabat, Marrakech, and Tangier. The Al-Boraq high-speed train connects Tangier and Casablanca.',
+        icon: React.createElement(Train),
+    },
+    {
+        id: 'bus',
+        name: 'Buses (CTM & Supratours)',
+        description: 'An extensive and reliable network that covers almost the entire country, including smaller towns and areas not served by trains. A great budget-friendly option.',
+        icon: React.createElement(Bus),
+    },
+    {
+        id: 'tram',
+        name: 'Trams',
+        description: 'Modern and efficient tramway systems operate in Casablanca and Rabat, making it easy to navigate within these bustling cities.',
+        icon: React.createElement(TramFront),
+    },
+    {
+        id: 'taxi',
+        name: 'Taxis (Petit & Grand)',
+        description: 'Petit Taxis (small taxis) are for inner-city travel and are metered. Grand Taxis (large taxis) operate on fixed routes between cities or to airports.',
+        icon: React.createElement(Car),
+    },
+    {
+        id: 'ride-sharing',
+        name: 'Ride-Sharing',
+        description: 'Services like Careem and inDriver are available in major cities, offering a convenient alternative to traditional taxis.',
+        icon: React.createElement(Smartphone),
+    },
+];
 
 export const stadiums: Stadium[] = [
   {

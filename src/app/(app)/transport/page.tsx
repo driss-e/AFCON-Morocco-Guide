@@ -1,4 +1,5 @@
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { TransportCard } from '@/components/transport-card';
+import { transportOptions } from '@/lib/data';
 
 export default function TransportPage() {
   return (
@@ -6,16 +7,14 @@ export default function TransportPage() {
       <h1 className="text-4xl font-bold tracking-tight font-headline mb-8">
         Getting Around Morocco
       </h1>
-      <Card>
-        <CardHeader>
-          <CardTitle>Coming Soon</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <p>
-            A comprehensive guide to all transportation options, including trams, buses, taxis, ride-sharing, trains, and stadium shuttles, is on its way.
-          </p>
-        </CardContent>
-      </Card>
+      <p className="text-muted-foreground mb-8 max-w-3xl">
+        Navigating Morocco is part of the adventure. From modern high-speed trains to traditional petit taxis, here’s a guide to the best ways to travel within and between cities during your AFCON trip.
+      </p>
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+        {transportOptions.map((option) => (
+          <TransportCard key={option.id} transportOption={option} />
+        ))}
+      </div>
     </div>
   );
 }
