@@ -125,6 +125,24 @@
       "description": "Musicians playing traditional Gnawa instruments.",
       "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan music"
+    },
+    {
+      "id": "culture-hammam",
+      "description": "The interior of a traditional Moroccan hammam.",
+      "imageUrl": "https://picsum.photos/seed/culture-hammam/600/400",
+      "imageHint": "hammam interior"
+    },
+    {
+      "id": "culture-fantasia",
+      "description": "Riders on horseback during a Fantasia performance.",
+      "imageUrl": "https://images.unsplash.com/photo-1760544815900-dfb0d65beaaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3JzZWJhY2slMjByaWRlcnN8ZW58MHx8fHwxNzYzMTU3NjU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "horseback riders"
+    },
+    {
+      "id": "culture-tannery",
+      "description": "The colorful leather tanneries of Fes.",
+      "imageUrl": "https://images.unsplash.com/photo-1683138166837-8405d8b680fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZWF0aGVyJTIwdGFubmVyeXxlbnwwfHx8fDE3NjMxNTc2NTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather tannery"
     }
   ]
 }

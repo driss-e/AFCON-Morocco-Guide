@@ -170,4 +170,7 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c5', title: 'The Flavor of Tagine', description: 'Delve into the world of Tagine, the iconic slow-cooked stew that is a staple of Moroccan cuisine.', category: 'Tradition', imageId: 'food-tagine' },
   { id: 'c6', title: 'Souks & Bargaining', description: 'Experience the vibrant marketplace culture and learn the friendly art of bargaining.', category: 'Tradition', imageId: 'activity-medina' },
   { id: 'c7', title: 'Zellige Tilework', description: 'Admire the intricate and colorful geometric tilework that adorns many Moroccan buildings.', category: 'Art', imageId: 'city-casablanca' },
+  { id: 'c8', title: 'Hammam Experience', description: 'Understand the cultural significance of the public bathhouse, a place for cleansing and socializing.', category: 'Tradition', imageId: 'culture-hammam' },
+  { id: 'c9', title: 'The Fantasia', description: 'Witness the exhilarating traditional equestrian performance that simulates a military charge.', category: 'Art', imageId: 'culture-fantasia' },
+  { id: 'c10', title: 'Leather Tanneries', description: 'Discover the ancient and pungent process of tanning leather in cities like Fes.', category: 'Tradition', imageId: 'culture-tannery' },
 ];
