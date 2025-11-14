@@ -59,6 +59,10 @@ export interface Restaurant {
   location: string;
   stadiumProximity: number;
   imageId: string;
+  mapLocation: {
+    lat: number;
+    lng: number;
+  };
 }
 
 export interface Article {

@@ -142,9 +142,9 @@ export const hotels: Hotel[] = [
 ];
 
 export const restaurants: Restaurant[] = [
-  { id: 'r1', name: 'Nomad', cuisine: 'Modern Moroccan', priceRange: 'mid-range', location: 'Marrakech Medina', stadiumProximity: 6, imageId: 'food-tagine' },
-  { id: 'r2', name: 'La Sqala', cuisine: 'Traditional Moroccan', priceRange: 'mid-range', location: 'Casablanca', stadiumProximity: 3, imageId: 'food-couscous' },
-  { id: 'r3', name: 'Dinarjat', cuisine: 'Fine Dining Moroccan', priceRange: 'luxury', location: 'Rabat Medina', stadiumProximity: 5, imageId: 'food-rfissa' },
+  { id: 'r1', name: 'Nomad', cuisine: 'Modern Moroccan', priceRange: 'mid-range', location: 'Marrakech Medina', stadiumProximity: 6, imageId: 'food-tagine', mapLocation: { lat: 31.6258, lng: -7.9863 } },
+  { id: 'r2', name: 'La Sqala', cuisine: 'Traditional Moroccan', priceRange: 'mid-range', location: 'Casablanca', stadiumProximity: 3, imageId: 'food-couscous', mapLocation: { lat: 33.6062, lng: -7.6205 } },
+  { id: 'r3', name: 'Dinarjat', cuisine: 'Fine Dining Moroccan', priceRange: 'luxury', location: 'Rabat Medina', stadiumProximity: 5, imageId: 'food-rfissa', mapLocation: { lat: 34.0272, lng: -6.8346 } },
 ];
 
 export const articles: Article[] = [
