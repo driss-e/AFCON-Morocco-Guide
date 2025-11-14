@@ -183,4 +183,9 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c18', title: 'Pottery and Ceramics', description: 'Discover the vibrant, hand-painted pottery from cities like Safi and Fes.', category: 'Art', imageId: 'culture-pottery' },
   { id: 'c19', title: 'Moroccan Wedding', description: 'Learn about the elaborate, multi-day celebrations that are a cornerstone of family and community life.', category: 'Tradition', imageId: 'culture-wedding' },
   { id: 'c20', title: 'The Doors of Morocco', description: 'Admire the ornate and symbolic doors that grace the entrances to riads, mosques, and homes.', category: 'Art', imageId: 'culture-doors' },
+  { id: 'c21', title: 'Moroccan Lanterns', description: 'Discover the intricate craftsmanship of traditional Moroccan lanterns that cast mesmerizing patterns of light.', category: 'Art', imageId: 'culture-lanterns' },
+  { id: 'c22', title: 'Andalusian Music', description: 'Listen to the classical music of Morocco, a legacy of the Moorish period in Spain, featuring ouds, violins, and drums.', category: 'Music', imageId: 'culture-andalusian' },
+  { id: 'c23', title: 'Arabic Calligraphy', description: 'Appreciate the beauty of Arabic calligraphy, an art form that adorns everything from manuscripts to architecture.', category: 'Art', imageId: 'culture-calligraphy' },
 ];
+
+    

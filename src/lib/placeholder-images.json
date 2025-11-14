@@ -123,7 +123,7 @@
     {
       "id": "culture-music",
       "description": "Musicians playing traditional Gnawa instruments.",
-      "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan music"
     },
     {
@@ -159,7 +159,7 @@
     {
       "id": "culture-henna",
       "description": "Intricate Henna designs being applied to hands.",
-      "imageUrl": "https://images.unsplash.com/photo-1514178703120-3fa66528901d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVubmElMjBhcnR8ZW58MHx8fHwxNzYzMTU3ODc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1514178703120-3fa66528901d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVubmElMjBhcnR8ZW58MHx8fHwxNzYzMTU3ODc1fDA&ixlib_rb-4.1.0&q=80&w=1080",
       "imageHint": "henna art"
     },
     {
@@ -171,32 +171,50 @@
     {
       "id": "culture-carpets",
       "description": "Colorful, hand-woven Moroccan Berber carpets on display.",
-      "imageUrl": "https://images.unsplash.com/photo-1610423126131-28c11a684534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMGNhcnBldHxlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1610423126131-28c11a684534?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMGNhcnBldHxlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan carpet"
     },
     {
       "id": "culture-spices",
       "description": "A vibrant array of spices in a Moroccan souk, including Ras el Hanout.",
-      "imageUrl": "https://images.unsplash.com/photo-1594917543819-2173f0d4a7c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMHNwaWNlc3xlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594917543819-2173f0d4a7c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMHNwaWNlc3xlbnwwfHx8fDE3NjM0NTk4MDd8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan spices"
     },
     {
       "id": "culture-pottery",
       "description": "Hand-painted ceramic pottery and tagines for sale in a Moroccan market.",
-      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3JvY2NhbiUyMHBvdHRlcnl8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3JvY2NhbiUyMHBvdHRlcnl8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan pottery"
     },
     {
       "id": "culture-wedding",
       "description": "A Moroccan bride in traditional attire during a wedding celebration.",
-      "imageUrl": "https://images.unsplash.com/photo-1604274246733-14a0bf64a66a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3JvY2NhbiUyMHdlZGRpbmd8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604274246733-14a0bf64a66a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb3JvY2NhbiUyMHdlZGRpbmd8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan wedding"
     },
     {
       "id": "culture-doors",
       "description": "An ornate and beautifully detailed traditional Moroccan door.",
-      "imageUrl": "https://images.unsplash.com/photo-1590582763321-a4235e80b249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3JvY2NhbiUyMGRvb3J8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590582763321-a4235e80b249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3JvY2NhbiUyMGRvb3J8ZW58MHx8fHwxNzYzNDU5ODA3fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan door"
+    },
+    {
+      "id": "culture-lanterns",
+      "description": "Intricate metal and glass Moroccan lanterns casting a warm glow.",
+      "imageUrl": "https://images.unsplash.com/photo-1761456306087-5f46fec09d28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMGxhbnRlcm5zfGVufDB8fHx8MTc2MzE1OTAzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan lanterns"
+    },
+    {
+      "id": "culture-andalusian",
+      "description": "A group of musicians playing classical Andalusian music on traditional instruments.",
+      "imageUrl": "https://images.unsplash.com/photo-1480457330430-f47a04086de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3VkJTIwbXVzaWN8ZW58MHx8fHwxNzYzMTU5MDM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oud music"
+    },
+    {
+      "id": "culture-calligraphy",
+      "description": "A close-up of beautiful Arabic calligraphy on a tiled wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1603520781806-dbedf904bf32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmFiaWMlMjBjYWxsaWdyYXBoeXxlbnwwfHx8fDE3NjMxNDUyOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arabic calligraphy"
     }
   ]
 }
