@@ -166,17 +166,17 @@ export const cultureItems: CultureInfo[] = [
   { id: 'c1', title: 'The Art of the Riad', description: 'Discover the beauty and tranquility of traditional Moroccan courtyard houses.', category: 'Art', imageId: 'culture-riad' },
   { id: 'c2', title: 'Mint Tea Ceremony', description: 'Learn about the rituals and importance of hospitality associated with Moroccan mint tea.', category: 'Tradition', imageId: 'culture-tea' },
   { id: 'c3', title: 'Gnawa Music', description: 'Explore the mystical sounds and spiritual roots of Gnawa music, a cornerstone of Moroccan heritage.', category: 'Music', imageId: 'culture-music' },
-  { id: 'c4', title: 'Greetings and Etiquette', description: 'A guide to polite greetings and social etiquette to navigate interactions with respect.', category: 'Etiquette', imageId: 'activity-medina' },
+  { id: 'c4', title: 'Greetings and Etiquette', description: 'A guide to polite greetings and social etiquette to navigate interactions with respect.', category: 'Etiquette', imageId: 'culture-etiquette' },
   { id: 'c5', title: 'The Flavor of Tagine', description: 'Delve into the world of Tagine, the iconic slow-cooked stew that is a staple of Moroccan cuisine.', category: 'Tradition', imageId: 'food-tagine' },
   { id: 'c6', title: 'Souks & Bargaining', description: 'Experience the vibrant marketplace culture and learn the friendly art of bargaining.', category: 'Tradition', imageId: 'activity-medina' },
-  { id: 'c7', title: 'Zellige Tilework', description: 'Admire the intricate and colorful geometric tilework that adorns many Moroccan buildings.', category: 'Art', imageId: 'city-casablanca' },
+  { id: 'c7', title: 'Zellige Tilework', description: 'Admire the intricate and colorful geometric tilework that adorns many Moroccan buildings.', category: 'Art', imageId: 'culture-zellige' },
   { id: 'c8', title: 'Hammam Experience', description: 'Understand the cultural significance of the public bathhouse, a place for cleansing and socializing.', category: 'Tradition', imageId: 'culture-hammam' },
   { id: 'c9', title: 'The Fantasia', description: 'Witness the exhilarating traditional equestrian performance that simulates a military charge.', category: 'Art', imageId: 'culture-fantasia' },
   { id: 'c10', title: 'Leather Tanneries', description: 'Discover the ancient and pungent process of tanning leather in cities like Fes.', category: 'Tradition', imageId: 'culture-tannery' },
   { id: 'c11', title: 'The Moroccan Caftan', description: 'Explore the elegance and history of the Caftan, a traditional Moroccan garment worn for special occasions.', category: 'Tradition', imageId: 'culture-caftan' },
   { id: 'c12', title: 'Amazigh (Berber) Heritage', description: 'Learn about the indigenous Amazigh people, their language, and their rich cultural contributions to Morocco.', category: 'Tradition', imageId: 'culture-amazigh' },
   { id: 'c13', title: 'Henna Art', description: 'Discover the tradition of Henna, a form of temporary body art used for celebrations and blessings.', category: 'Art', imageId: 'culture-henna' },
-  { id: 'c14', title: 'Storytelling in Jemaa el-Fnaa', description: 'Experience the ancient art of storytelling (Hikayat) that comes alive in Marrakech\'s main square.', category: 'Art', imageId: 'city-marrakech' },
+  { id: 'c14', title: 'Storytelling in Jemaa el-Fnaa', description: 'Experience the ancient art of storytelling (Hikayat) that comes alive in Marrakech\'s main square.', category: 'Art', imageId: 'culture-storytelling' },
   { id: 'c15', title: 'Argan Oil Production', description: 'Learn how the famous Argan oil is traditionally produced by local cooperatives, a process unique to Morocco.', category: 'Tradition', imageId: 'culture-argan' },
   { id: 'c16', title: 'Moroccan Carpets', description: 'Unravel the stories woven into intricate Berber carpets, each with unique regional patterns and colors.', category: 'Art', imageId: 'culture-carpets' },
   { id: 'c17', title: 'Ras el Hanout', description: 'Explore the "head of the shop" spice blend, a complex mix that can contain over 30 ingredients.', category: 'Tradition', imageId: 'culture-spices' },
@@ -189,3 +189,4 @@ export const cultureItems: CultureInfo[] = [
 ];
 
     
+

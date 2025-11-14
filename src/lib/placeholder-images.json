@@ -45,7 +45,7 @@
     {
       "id": "city-rabat",
       "description": "The picturesque blue and white streets of the Kasbah of the Udayas in Rabat.",
-      "imageUrl": "https://images.unsplash.com/photo-1506625361699-f5757171b16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVlJTIwY2l0eXxlbnwwfHx8fDE3NjMwNTU4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1506625361699-f5757171b16a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVlJTIwY2l0eXxlbnwwfHx8fDE3NjMwNTU4MTJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "blue city"
     },
     {
@@ -69,13 +69,13 @@
     {
       "id": "hotel-3",
       "description": "A mid-range hotel with modern amenities.",
-      "imageUrl": "https://images.unsplash.com/photo-1678698437400-ce344b987821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3RlbHxlbnwwfHx8fDE3NjMwOTc4MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1678698437400-ce344b987821?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3RlbHxlbnwwfHx8fDE3NjMwOTc4MjZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "modern hotel"
     },
     {
       "id": "food-tagine",
       "description": "A delicious Moroccan tagine, slow-cooked to perfection.",
-      "imageUrl": "https://images.unsplash.com/photo-1682370207954-c8a9cccaabb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3JvY2NhbiUyMGZvb2R8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1682370207954-c8a9cccaabb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3JvY2NhbiUyMGZvb2R8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan food"
     },
     {
@@ -99,7 +99,7 @@
     {
       "id": "activity-medina",
       "description": "Exploring the narrow, bustling alleys of a Moroccan medina.",
-      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXQlMjBzdHJlZXR8ZW58MHx8fHwxNzYzMTI3NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604752787279-c167051c9e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXJrZXQlMjBzdHJlZXR8ZW58MHx8fHwxNzYzMTI3NDU4fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "market street"
     },
     {
@@ -111,7 +111,7 @@
     {
       "id": "culture-riad",
       "description": "The tranquil inner courtyard of a traditional Moroccan Riad.",
-      "imageUrl": "https://images.unsplash.com/photo-1708823081954-1a9fd9266e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3JvY2NhbiUyMHJpYWR8ZW58MHx8fHwxNzYzMTQ3ODQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1708823081954-1a9fd9266e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3JvY2NhbiUyMHJpYWR8ZW58MHx8fHwxNzYzMTQ3ODQ4fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan riad"
     },
     {
@@ -123,13 +123,25 @@
     {
       "id": "culture-music",
       "description": "Musicians playing traditional Gnawa instruments.",
-      "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "moroccan music"
+    },
+    {
+      "id": "culture-etiquette",
+      "description": "Two people shaking hands in a respectful greeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYW5kc2hha2V8ZW58MHx8fHwxNzY0NTk5MDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handshake greeting"
+    },
+    {
+      "id": "culture-zellige",
+      "description": "Close-up of intricate, colorful Zellige tilework.",
+      "imageUrl": "https://images.unsplash.com/photo-1618230542608-432fad18be98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3JvY2NhbiUyMHRpbGVzfGVufDB8fHx8MTc2NDU5OTA5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan tiles"
     },
     {
       "id": "culture-hammam",
       "description": "The interior of a traditional Moroccan hammam.",
-      "imageUrl": "https://picsum.photos/seed/culture-hammam/600/400",
+      "imageUrl": "https://images.unsplash.com/photo-1570162656305-6d036e9de415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW1tYW18ZW58MHx8fHwxNzY0NTk5MTI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "hammam interior"
     },
     {
@@ -163,9 +175,15 @@
       "imageHint": "henna art"
     },
     {
+      "id": "culture-storytelling",
+      "description": "A storyteller captivating an audience in a busy square.",
+      "imageUrl": "https://images.unsplash.com/photo-1544322239-a7876a443198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhdWRpZW5jZXxlbnwwfHx8fDE3NjQ1OTkyNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "storyteller audience"
+    },
+    {
       "id": "culture-argan",
       "description": "A woman demonstrating traditional Argan oil extraction.",
-      "imageUrl": "https://images.unsplash.com/photo-1600428865979-b3c26265fa9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmdhbiUyMG9pbHxlbnwwfHx8fDE3NjMxMjAwODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1600428865979-b3c26265fa9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmdhbiUyMG9pbHxlbnwwfHx8fDE3NjMxMjAwODl8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "argan oil"
     },
     {
