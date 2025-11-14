@@ -34,12 +34,6 @@ export default function HomePage() {
               Your ultimate guide to stadiums, cities, culture, and more for the
               African Cup of Nations 2025.
             </p>
-            <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
-              <Link href="/plan-trip">
-                <Sparkles className="mr-2 h-5 w-5" />
-                Plan Your Trip with AI
-              </Link>
-            </Button>
           </div>
         </div>
       </section>

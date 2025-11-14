@@ -10,7 +10,6 @@ import {
   Home,
   LayoutGrid,
   Map,
-  Sparkles,
   Train,
 } from 'lucide-react';
 
@@ -34,11 +33,6 @@ import { ThemeToggle } from './theme-toggle';
 
 const navItems: NavItem[] = [
   { title: 'Home', href: '/', icon: <Home /> },
-  {
-    title: 'Plan Your Trip',
-    href: '/plan-trip',
-    icon: <Sparkles />,
-  },
   { title: 'Stadiums', href: '/stadiums', icon: <Building2 /> },
   { title: 'Cities', href: '/cities', icon: <Map /> },
   { title: 'Hotels', href: '/hotels', icon: <Building2 /> },
