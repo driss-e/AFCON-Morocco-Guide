@@ -89,3 +89,11 @@ export interface TransportOption {
   description: string;
   icon: React.ReactNode;
 }
+
+export interface CultureInfo {
+  id: string;
+  title: string;
+  description: string;
+  category: 'Tradition' | 'Music' | 'Art' | 'Etiquette';
+  imageId: string;
+}

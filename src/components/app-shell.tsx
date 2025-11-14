@@ -8,6 +8,7 @@ import {
   Contact,
   CookingPot,
   Home,
+  Landmark,
   LayoutGrid,
   Map,
   Train,
@@ -38,6 +39,7 @@ const navItems: NavItem[] = [
   { title: 'Hotels', href: '/hotels', icon: <Building2 /> },
   { title: 'Transport', href: '/transport', icon: <Train /> },
   { title: 'Food', href: '/food', icon: <CookingPot /> },
+  { title: 'Culture', href: '/culture', icon: <Landmark /> },
   {
     title: 'Things To Do',
     href: '/things-to-do',

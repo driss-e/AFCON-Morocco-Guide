@@ -1,4 +1,4 @@
-import type { Stadium, City, Hotel, Restaurant, Article, Activity, TransportOption } from './types';
+import type { Stadium, City, Hotel, Restaurant, Article, Activity, TransportOption, CultureInfo } from './types';
 import { Train, Bus, TramFront, Car, Smartphone } from 'lucide-react';
 import React from 'react';
 
@@ -160,4 +160,11 @@ export const activities: Activity[] = [
     { id: 'a4', title: 'Surfing in Taghazout', description: 'Ride the waves of the Atlantic in one of the world\'s best surfing spots.', category: 'Adventure', imageId: 'activity-surfing'},
     { id: 'a5', title: 'Traditional Hammam & Spa', description: 'Relax and rejuvenate with a traditional Moroccan spa experience.', category: 'Relaxation', imageId: 'hotel-1'},
     { id: 'a6', title: 'Shopping in the Souks', description: 'Find unique crafts, spices, and souvenirs in the bustling markets.', category: 'Shopping', imageId: 'city-marrakech'},
+];
+
+export const cultureItems: CultureInfo[] = [
+  { id: 'c1', title: 'The Art of the Riad', description: 'Discover the beauty and tranquility of traditional Moroccan courtyard houses.', category: 'Art', imageId: 'culture-riad' },
+  { id: 'c2', title: 'Mint Tea Ceremony', description: 'Learn about the rituals and importance of hospitality associated with Moroccan mint tea.', category: 'Tradition', imageId: 'culture-tea' },
+  { id: 'c3', title: 'Gnawa Music', description: 'Explore the mystical sounds and spiritual roots of Gnawa music, a cornerstone of Moroccan heritage.', category: 'Music', imageId: 'culture-music' },
+  { id: 'c4', title: 'Greetings and Etiquette', description: 'A guide to polite greetings and social etiquette to navigate interactions with respect.', category: 'Etiquette', imageId: 'activity-medina' },
 ];

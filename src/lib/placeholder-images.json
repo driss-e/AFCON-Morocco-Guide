@@ -107,6 +107,24 @@
       "description": "A surfer riding a wave on the Moroccan coast.",
       "imageUrl": "https://images.unsplash.com/photo-1723301205328-1079fe589f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvY2VhbiUyMHN1cmZpbmd8ZW58MHx8fHwxNzYzMTU1NjEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "ocean surfing"
+    },
+    {
+      "id": "culture-riad",
+      "description": "The tranquil inner courtyard of a traditional Moroccan Riad.",
+      "imageUrl": "https://images.unsplash.com/photo-1708823081954-1a9fd9266e9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3JvY2NhbiUyMHJpYWR8ZW58MHx8fHwxNzYzMTQ3ODQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan riad"
+    },
+    {
+      "id": "culture-tea",
+      "description": "A traditional Moroccan tea set with a silver teapot and glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1624446788471-56b98ede8ee1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3JvY2NhbiUyMHRlYXxlbnwwfHx8fDE3NjMxNTczMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan tea"
+    },
+    {
+      "id": "culture-music",
+      "description": "Musicians playing traditional Gnawa instruments.",
+      "imageUrl": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMG11c2ljfGVufDB8fHx8MTc2MzE1NzMxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan music"
     }
   ]
 }
