@@ -20,19 +20,23 @@ export function CityCard({ city }: CityCardProps) {
 
   return (
     <Card className="overflow-hidden transition-all hover:shadow-lg">
-      {placeholder && (
-        <div className="relative h-48 w-full">
-          <Image
-            src={placeholder.imageUrl}
-            alt={placeholder.description}
-            data-ai-hint={placeholder.imageHint}
-            fill
-            className="object-cover"
-          />
-        </div>
-      )}
+      <Link href={`/cities/${city.id}`}>
+        {placeholder && (
+          <div className="relative h-48 w-full">
+            <Image
+              src={placeholder.imageUrl}
+              alt={placeholder.description}
+              data-ai-hint={placeholder.imageHint}
+              fill
+              className="object-cover"
+            />
+          </div>
+        )}
+      </Link>
       <CardHeader>
-        <CardTitle className="font-headline text-2xl">{city.name}</CardTitle>
+        <CardTitle className="font-headline text-2xl">
+          <Link href={`/cities/${city.id}`}>{city.name}</Link>
+        </CardTitle>
         <CardDescription>{city.description}</CardDescription>
       </CardHeader>
       <CardContent>
