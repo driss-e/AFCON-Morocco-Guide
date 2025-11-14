@@ -93,6 +93,7 @@ export const cities: City[] = [
     transport: 'Well-served by taxis, buses, and horse-drawn carriages (calèches).',
     stadiumId: 'marrakech',
     imageId: 'city-marrakech',
+    mapLocation: { lat: 31.6295, lng: -7.9811 },
   },
   {
     id: 'casablanca',
@@ -104,6 +105,7 @@ export const cities: City[] = [
     transport: 'Features a modern tramway system, extensive bus network, and train connections.',
     stadiumId: 'casablanca',
     imageId: 'city-casablanca',
+    mapLocation: { lat: 33.5731, lng: -7.5898 },
   },
   {
     id: 'rabat',
@@ -115,6 +117,7 @@ export const cities: City[] = [
     transport: 'Efficient tramway and bus systems. Easy to navigate.',
     stadiumId: 'rabat',
     imageId: 'city-rabat',
+    mapLocation: { lat: 34.0209, lng: -6.8417 },
   },
    {
     id: 'agadir',
@@ -126,15 +129,16 @@ export const cities: City[] = [
     transport: 'Mainly served by buses and taxis.',
     stadiumId: 'agadir',
     imageId: 'city-agadir',
+    mapLocation: { lat: 30.4278, lng: -9.5981 },
   },
 ];
 
 export const hotels: Hotel[] = [
-  { id: 'h1', name: 'Royal Mansour', description: 'An opulent oasis offering private riads, three Michelin-starred restaurants, and a world-class spa, representing the pinnacle of Moroccan luxury.', price: 'luxury', rating: 5, distanceToStadium: 5.2, cityId: 'marrakech', imageId: 'hotel-1' },
-  { id: 'h2', name: 'Ibis Budget', description: 'A clean, modern, and affordable option for travelers, providing essential comfort and convenience near the city center.', price: 'budget', rating: 3, distanceToStadium: 2.1, cityId: 'casablanca', imageId: 'hotel-2' },
-  { id: 'h3', name: 'Sofitel Jardin des Roses', description: 'A luxurious hotel set in a vast garden, featuring elegant rooms, a magnificent spa, and several gourmet restaurants.', price: 'luxury', rating: 5, distanceToStadium: 3.5, cityId: 'rabat', imageId: 'hotel-1' },
-  { id: 'h4', name: 'Hotel Riu Palace Tikida', description: 'An all-inclusive beachfront resort with multiple pools, themed restaurants, and direct access to Agadir\'s sandy shores.', price: 'mid-range', rating: 4, distanceToStadium: 4.0, cityId: 'agadir', imageId: 'hotel-3' },
-  { id: 'h5', name: 'Kenzi Tower Hotel', description: 'Located in one of Casablanca\'s twin towers, this hotel offers panoramic city views, a premium spa, and sophisticated dining options.', price: 'mid-range', rating: 4, distanceToStadium: 1.5, cityId: 'casablanca', imageId: 'hotel-3'},
+  { id: 'h1', name: 'Royal Mansour', description: 'An opulent oasis offering private riads, three Michelin-starred restaurants, and a world-class spa, representing the pinnacle of Moroccan luxury.', price: 'luxury', rating: 5, distanceToStadium: 5.2, cityId: 'marrakech', imageId: 'hotel-1', mapLocation: { lat: 31.6247, lng: -7.9947 } },
+  { id: 'h2', name: 'Ibis Budget', description: 'A clean, modern, and affordable option for travelers, providing essential comfort and convenience near the city center.', price: 'budget', rating: 3, distanceToStadium: 2.1, cityId: 'casablanca', imageId: 'hotel-2', mapLocation: { lat: 33.5855, lng: -7.6133 } },
+  { id: 'h3', name: 'Sofitel Jardin des Roses', description: 'A luxurious hotel set in a vast garden, featuring elegant rooms, a magnificent spa, and several gourmet restaurants.', price: 'luxury', rating: 5, distanceToStadium: 3.5, cityId: 'rabat', imageId: 'hotel-1', mapLocation: { lat: 33.9850, lng: -6.8493 } },
+  { id: 'h4', name: 'Hotel Riu Palace Tikida', description: 'An all-inclusive beachfront resort with multiple pools, themed restaurants, and direct access to Agadir\'s sandy shores.', price: 'mid-range', rating: 4, distanceToStadium: 4.0, cityId: 'agadir', imageId: 'hotel-3', mapLocation: { lat: 30.4074, lng: -9.6200 } },
+  { id: 'h5', name: 'Kenzi Tower Hotel', description: 'Located in one of Casablanca\'s twin towers, this hotel offers panoramic city views, a premium spa, and sophisticated dining options.', price: 'mid-range', rating: 4, distanceToStadium: 1.5, cityId: 'casablanca', imageId: 'hotel-3', mapLocation: { lat: 33.5901, lng: -7.6337 } },
 ];
 
 export const restaurants: Restaurant[] = [

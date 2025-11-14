@@ -1,12 +1,14 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { Star, MapPin, DollarSign } from 'lucide-react';
+import { Star, MapPin, DollarSign, ExternalLink } from 'lucide-react';
+import Link from 'next/link';
 
 import { hotels, cities } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
+import { Button } from '@/components/ui/button';
 
 function renderStars(rating: number) {
     const stars = [];
@@ -32,6 +34,7 @@ export default function HotelDetailPage({ params }: { params: { id: string } }) 
 
   const placeholder = PlaceHolderImages.find((p) => p.id === hotel.imageId);
   const city = cities.find(c => c.id === hotel.cityId);
+  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${hotel.mapLocation.lat},${hotel.mapLocation.lng}`;
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -51,7 +54,7 @@ export default function HotelDetailPage({ params }: { params: { id: string } }) 
           )}
         </div>
         <div className="md:col-span-2">
-          <Card>
+          <Card className="flex flex-col h-full">
             <CardHeader>
               <CardTitle className="text-4xl font-bold font-headline">{hotel.name}</CardTitle>
                <div className="flex items-center gap-2 text-lg text-muted-foreground pt-2">
@@ -63,7 +66,7 @@ export default function HotelDetailPage({ params }: { params: { id: string } }) 
                 )}
               </div>
             </CardHeader>
-            <CardContent className="space-y-4">
+            <CardContent className="space-y-4 flex-grow">
                 <div className="flex items-center justify-between">
                     <div className="flex items-center gap-1">{renderStars(hotel.rating)}</div>
                     <Badge variant="secondary" className="capitalize text-lg">{hotel.price}</Badge>
@@ -78,6 +81,14 @@ export default function HotelDetailPage({ params }: { params: { id: string } }) 
                     <span>{hotel.distanceToStadium}km to stadium</span>
                 </div>
             </CardContent>
+            <CardFooter className="flex-col items-stretch space-y-2">
+                 <Button asChild className="w-full">
+                    <Link href={googleMapsUrl} target="_blank" rel="noopener noreferrer">
+                        View on Map <ExternalLink className="ml-2" />
+                    </Link>
+                </Button>
+                <Button className="w-full" disabled>Request Reservation (coming soon)</Button>
+            </CardFooter>
           </Card>
         </div>
       </div>

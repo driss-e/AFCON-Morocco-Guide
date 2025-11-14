@@ -30,6 +30,10 @@ export interface City {
   transport: string;
   stadiumId: string;
   imageId: string;
+  mapLocation: {
+    lat: number;
+    lng: number;
+  };
 }
 
 export interface Hotel {
@@ -41,6 +45,10 @@ export interface Hotel {
   distanceToStadium: number;
   cityId: string;
   imageId: string;
+  mapLocation: {
+    lat: number;
+    lng: number;
+  };
 }
 
 export interface Restaurant {
